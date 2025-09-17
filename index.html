@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Flavors of Fusion</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Flavors of Fusion</h1>
+  </header>
+  <nav>
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="beef.html">Beef</a></li>
+      <li><a href="rice.html">Rice</a></li>
+      <li><a href="breakfast.html">Breakfast</a></li>
+      <li><a href="drinks.html">Drinks</a></li>
+      <li><a href="dessert.html">Dessert</a></li>
+      <li><a href="juice.html">Juice</a></li>
+      <li><a href="curry.html">Curry</a></li>
+    </ul>
+  </nav>
+
+  <div class="main-banner">
+    <img src="images/banner.jpg" alt="Banner">
+    <div class="banner-text">
+      <h2>Welcome to DelishDash</h2>
+      <p>Order your favorite Ban
+        gladeshi and Italian dishes in a click!</p>
+    </div>
+  </div>
+
+  <div class="container">
+    <h2>Popular Items</h2>
+    <div class="food-grid">
+      <div class="food-card">
+        <img src="images/beef-kebab.jpg" alt="Beef Kebab">
+        <h3>Beef Kebab</h3>
+        <p>Juicy grilled kebabs seasoned with local spices.</p>
+        <div class="price-order">
+          <span class="price">৳২৫০</span>
+          <button class="order-btn" onclick="openPopup('Beef Kebab')">Order Now</button>
+        </div>
+      </div>
+      <div class="food-card">
+        <img src="images/rice.jpg" alt="Fried Rice">
+        <h3>Fried Rice</h3>
+        <p>Egg & veggie fried rice served with chicken fry.</p>
+        <div class="price-order">
+          <span class="price">৳১৮০</span>
+          <button class="order-btn" onclick="openPopup('Fried Rice')">Order Now</button>
+        </div>
+      </div>
+      <div class="food-card">
+        <img src="images/spaghetti.jpg" alt="Spaghetti">
+        <h3>Italian Spaghetti</h3>
+        <p>Classic Italian spaghetti in rich tomato sauce.</p>
+        <div class="price-order">
+          <span class="price">৳২২০</span>
+          <button class="order-btn" onclick="openPopup('Italian Spaghetti')">Order Now</button>
+        </div>
+      </div>
+      <div class="food-card">
+        <img src="images/chicken-roll.jpg" alt="Chicken Roll">
+        <h3>Chicken Roll</h3>
+        <p>Spiced chicken rolled in soft paratha bread.</p>
+        <div class="price-order">
+          <span class="price">৳১০০</span>
+          <button class="order-btn" onclick="openPopup('Chicken Roll')">Order Now</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="container">
+    <h2>Snacks & Sweets</h2>
+    <div class="food-grid">
+      <div class="food-card">
+        <img src="images/Nuts.jpg" alt="Nuts">
+        <h3>Dry Nuts</h3>
+        <p>Healthy and crunchy mixed dry nuts.</p>
+        <div class="price-order">
+          <span class="price">৳১২০</span>
+          <button class="order-btn" onclick="openPopup('Dry Nuts')">Order Now</button>
+        </div>
+      </div>
+      <div class="food-card">
+        <img src="images/jellys.jpg" alt="Jellys">
+        <h3>Fruit Jellys</h3>
+        <p>Strawberry, Mango & Apple flavoured jellys.</p>
+        <div class="price-order">
+          <span class="price">৳৪০</span>
+          <button class="order-btn" onclick="openPopup('Fruit Jellys')">Order Now</button>
+        </div>
+      </div>
+      <div class="food-card">
+        <img src="images/popcorn.jpg" alt="Popcorn">
+        <h3>Chocolate Popcorn</h3>
+        <p>Sweet and crunchy chocolate-flavored popcorn.</p>
+        <div class="price-order">
+          <span class="price">৳৬০</span>
+          <button class="order-btn" onclick="openPopup('Chocolate Popcorn')">Order Now</button>
+        </div>
+      </div>
+      <div class="food-card">
+        <img src="images/wafer.jpg" alt="Wafer">
+        <h3>Mixed Wafer</h3>
+        <p>Assorted flavored wafers – chocolate, vanilla & strawberry.</p>
+        <div class="price-order">
+          <span class="price">৳৩০</span>
+          <button class="order-btn" onclick="openPopup('Mixed Wafer')">Order Now</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="side-menu">
+    <h3>Explore More Categories</h3>
+    <div class="side-grid">
+      <div class="side-item">
+        <img src="images/sandwich.jpg" alt="Sandwich">
+        <p>Club Sandwich</p>
+      </div>
+      <div class="side-item">
+        <img src="images/biscuit.jpg" alt="Biscuit">
+        <p>Milk Biscuits</p>
+      </div>
+      <div class="side-item">
+        <img src="images/pasta.jpg" alt="Pasta">
+        <p>Cheesy Pasta</p>
+      </div>
+      <div class="side-item">
+        <img src="images/fries.jpg" alt="Fries">
+        <p>French Fries</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="contact-section-dark">
+    <div class="contact-left">
+      <h2>Contact Us</h2>
+      <form action="#" method="POST">
+        <input type="text" name="name" placeholder="Your Name" required>
+        <input type="text" name="phone" placeholder="Phone Number" required>
+        <textarea name="message" rows="5" placeholder="Your Review or Message..." required></textarea>
+        <button type="submit">Submit</button>
+      </form>
+    </div>
+    <div class="contact-right">
+      <h3>Visit Us</h3>
+      <p><strong>Phone:</strong> +8801234567890</p>
+      <p><strong>Address:</strong> 123, Fusion Street, Dhaka, Bangladesh</p>
+      <p><strong>Email:</strong> contact@delishdash.com</p>
+      <h4>Opening Hours</h4>
+      <p>Everyday: 10:00 AM - 10:00 PM</p>
+    </div>
+  </div>
+
+  <!-- পপআপ ফর্ম -->
+  <div id="popupForm" style="display:none; position:fixed; top:50%; left:50%; transform:translate(-50%, -50%);
+      background:#fff; padding:20px; border:2px solid #333; z-index:1000;">
+    <h3>Place Your Order</h3>
+    <form action="order.php" method="POST">
+      <input type="hidden" name="food_id" id="popupFoodId" value="" />
+      
+      <label for="name">Your Name:</label><br />
+      <input type="text" id="name" name="name" required /><br /><br />
+
+      <label for="phone">Phone Number:</label><br />
+      <input type="text" id="phone" name="phone" required /><br /><br />
+
+      <label for="address">Delivery Address:</label><br />
+      <textarea id="address" name="address" rows="3" required></textarea><br /><br />
+
+      <button type="submit">Submit Order</button>
+      <button type="button" onclick="closePopup()">Cancel</button>
+    </form>
+  </div>
+
+  <script>
+    function openPopup(foodId) {
+      document.getElementById('popupFoodId').value = foodId;
+      document.getElementById('popupForm').style.display = 'block';
+    }
+
+    function closePopup() {
+      document.getElementById('popupForm').style.display = 'none';
+    }
+  </script>
+
+  <footer>
+    &copy; ২০২৫ DelishDash. All rights reserved.
+  </footer>
+
+</body>
+</html>
